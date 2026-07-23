@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | [English](README_EN.md)
 
-Ứng dụng web chạy cục bộ, hỗ trợ nhập light novel từ EPUB/TXT, tạo Translation Bible, dịch chương bằng Gemini API, biên tập kết quả và xuất lại thành Word hoặc EPUB.
+Ứng dụng web chạy localhost, hỗ trợ import light novel từ EPUB/TXT, tạo Translation Bible, dịch chương bằng Gemini API, biên tập kết quả và xuất lại thành Word hoặc EPUB.
 
 **Tác giả:** Vũ Thanh Phong  
 **Giấy phép:** MIT  
