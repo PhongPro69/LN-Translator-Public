@@ -1,46 +1,51 @@
 # LN Translator
 
-A local web application for importing EPUB/TXT light novels, generating a Translation Bible, translating chapters with the Gemini API, editing results, and exporting the finished work.
+[Tiếng Việt](README.md) | [English](README_EN.md)
 
-**Author:** Vũ Thanh Phong  
-**License:** MIT  
-**Copyright:** © 2026 Vũ Thanh Phong
+Ứng dụng web chạy cục bộ, hỗ trợ nhập light novel từ EPUB/TXT, tạo Translation Bible, dịch chương bằng Gemini API, biên tập kết quả và xuất lại thành Word hoặc EPUB.
 
-## Features
+**Tác giả:** Vũ Thanh Phong  
+**Giấy phép:** MIT  
+**Bản quyền:** © 2026 Vũ Thanh Phong
 
-- Import EPUB and TXT files.
-- Preserve the real chapter content instead of guessing chapter numbers from EPUB order.
-- Translate selected chapters or run an automatic queue.
-- Batch up to 3 chapters while keeping a conservative 50,000-character ceiling.
-- Generate a Translation Bible and glossary from the source text.
-- Compare raw and translated text in a split editor.
-- Find and replace across selected chapters.
-- Autosave the current project in the browser.
-- Backup and restore projects with JSON files.
-- Export translated content to Word or EPUB.
-- Use multiple Gemini models in priority order.
-- Optional local BGM player and visual themes.
+## Tính năng
 
-## Public Edition
+- Nhập truyện từ file EPUB và TXT.
+- Giữ nguyên nội dung thật của từng mục EPUB, không tự đoán số chương theo thứ tự trong file.
+- Dịch các chương đã chọn hoặc chạy hàng đợi tự động.
+- Ghép tối đa 3 chương trong một lượt với giới hạn an toàn 50.000 ký tự.
+- Tạo Translation Bible và bảng thuật ngữ từ nội dung gốc.
+- So sánh bản gốc và bản dịch trong trình biên tập hai cột.
+- Tìm và thay thế hàng loạt trong các chương đã chọn.
+- Tự động lưu dự án trong trình duyệt.
+- Sao lưu và khôi phục dự án bằng file JSON.
+- Xuất bản dịch sang Word hoặc EPUB.
+- Hỗ trợ nhiều model Gemini theo thứ tự ưu tiên.
+- Có trình phát BGM cục bộ và nhiều giao diện tùy chọn.
 
-This repository intentionally excludes personal assistant code, private character artwork, personal dialogue, API keys, local environments, and generated dependencies.
+## Yêu cầu hệ thống
 
-## Requirements
+- Windows 10 hoặc Windows 11
+- Python 3.11 trở lên
+- Node.js `^20.19.0` hoặc `>=22.12.0`
+- Gemini API key
 
-- Windows 10 or 11
-- Python 3.11 or newer
-- Node.js `^20.19.0` or `>=22.12.0`
-- A Gemini API key
+## Cài đặt nhanh
 
-## Quick Start
+1. Clone hoặc tải repository về máy.
+2. Chạy `setup-project.bat`.
+3. Mở file `backend/.env`.
+4. Thay `your_api_key_here` bằng Gemini API key của bạn.
+5. Chạy `start-all.bat`.
+6. Mở `http://localhost:5173`.
 
-1. Clone or download the repository.
-2. Run `setup-project.bat`.
-3. Open `backend/.env` and replace `your_api_key_here` with your Gemini API key.
-4. Run `start-all.bat`.
-5. Open `http://localhost:5173`.
+Ví dụ nội dung file `.env`:
 
-## Manual Setup
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+## Cài đặt thủ công
 
 ### Backend
 
@@ -61,7 +66,7 @@ npm ci
 npm run dev
 ```
 
-## Project Structure
+## Cấu trúc dự án
 
 ```text
 LN-Translator-Public/
@@ -79,26 +84,23 @@ LN-Translator-Public/
 ├─ setup-project.bat
 ├─ start-all.bat
 ├─ LICENSE
-├─ GITHUB_UPLOAD_GUIDE.md
+├─ README_EN.md
 └─ README.md
 ```
 
-## Security
+## Bảo mật
 
-- Never commit `backend/.env`.
-- Do not paste an API key into frontend source code.
-- Public Edition uses its own browser storage namespace, separate from the private build. Use the JSON Backup feature before clearing browser data or switching browser profiles.
+- Không commit file `backend/.env`.
+- Không ghi API key trực tiếp vào mã nguồn frontend.
+- Nên dùng chức năng Backup JSON trước khi xóa dữ liệu trình duyệt hoặc đổi profile trình duyệt.
 
-## Notes
+## Lưu ý
 
-- Gemini availability, pricing, and quota depend on the API project and selected model.
-- This project is designed for local use. Review translated text before publishing it.
-- Only translate content that you are legally allowed to process.
+- Khả năng sử dụng, giá và hạn mức Gemini phụ thuộc vào API project và model được chọn.
+- Dự án được thiết kế để chạy cục bộ trên máy người dùng.
+- Nên kiểm tra lại bản dịch trước khi xuất bản.
+- Chỉ xử lý các nội dung mà bạn có quyền sử dụng hợp pháp.
 
-## License
+## Giấy phép
 
-Released under the MIT License. See [LICENSE](LICENSE).
-
-## Publishing to GitHub
-
-See [GITHUB_UPLOAD_GUIDE.md](GITHUB_UPLOAD_GUIDE.md) for a step-by-step Vietnamese guide.
+Dự án được phát hành theo giấy phép MIT. Xem chi tiết tại [LICENSE](LICENSE).
