@@ -90,8 +90,6 @@ LN-Translator-Public/
 
 ## Bảo mật
 
-- Không commit file `backend/.env`.
-- Không ghi API key trực tiếp vào mã nguồn frontend.
 - Nên dùng chức năng Backup JSON trước khi xóa dữ liệu trình duyệt hoặc đổi profile trình duyệt.
 
 ## Lưu ý
