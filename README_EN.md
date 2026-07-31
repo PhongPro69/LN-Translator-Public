@@ -90,8 +90,6 @@ LN-Translator-Public/
 
 ## Security
 
-- Never commit `backend/.env`.
-- Do not place API keys directly in frontend source code.
 - Use the JSON Backup feature before clearing browser data or switching browser profiles.
 
 ## Notes
